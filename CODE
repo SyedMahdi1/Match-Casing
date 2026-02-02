@@ -1,0 +1,44 @@
+                # Basics of MATCH CASING in PYTHON
+                
+num=int(input("Enter A Number Between '1' or '0':\t")) 
+match num:
+    case 1:
+        print("Entered Number Is ONE")
+    case 0:
+        print("Entered Number Is ZERO")
+    case    _:
+        print("Entered Number Is Neither ONE nor ZERO")
+
+                    #   <------------------>
+                     
+            # Making A Simple COLOR SELECTOR Using MATCH CASING
+                        
+color=input("Enter A Color From These RED, BLUE, GREEN:\t")
+match color:
+    case "RED" | "red":# Symbol | means OR
+        print("You Selected RED Color")
+    case "BLUE" | "blue":# Symbol | means OR
+        print("You Selected BLUE Color")
+    case "GREEN" | "green":# Symbol | means OR
+        print("You Selected GREEN Color")
+    case    _:
+        print("You Selected A Color Which Is Not In The List")
+
+                    # <------------------>
+
+        # Making A Simple FRUIT SELECTOR Using MATCH CASING
+        
+fruit=str(input("Enter A Fruit Name"))
+match fruit:
+    case "Apple" | "apple":
+        print("You Selected Apple")
+    case "Banana" | "banana":
+        print("You Selected Banana")
+    case "Orange" | "orange":
+        print("You Selected Orange")
+    case _ if fruit=="Mango" | fruit=="mango":
+        print("You Selected A Fruit Whose Name Is Mango")
+    case _ if fruit=="Grapes" | fruit=="grapes":
+        print("You Selected A Fruit Whose Name Is Grapes")
+    case _:
+        print("You Selected A Fruit Which Is Not In The List")
